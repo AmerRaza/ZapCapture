@@ -36,4 +36,4 @@ dotnet run --project src/ZapCapture/ZapCapture.csproj
 
 ## License
 
-No license specified yet.
+Licensed under the [Apache License 2.0](LICENSE).
